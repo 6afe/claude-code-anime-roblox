@@ -1,0 +1,83 @@
+{
+  "name": "sleepy_star_mage",
+  "base_hue": 260.8,
+  "harmony": "split-complementary",
+  "rarity": "legendary",
+  "seed": 42,
+  "value_gaps": {
+    "hair_vs_outfit": 0.337,
+    "outfit_vs_skin": 0.641
+  },
+  "palette": {
+    "outfit_base": {
+      "hex": "#2E2148",
+      "shade": "#251334",
+      "highlight": "#3B2F53",
+      "hsv": [
+        260.8,
+        0.55,
+        0.284
+      ]
+    },
+    "outfit_support": {
+      "hex": "#734780",
+      "shade": "#5B2D5C",
+      "highlight": "#875E94",
+      "hsv": [
+        285.8,
+        0.45,
+        0.504
+      ]
+    },
+    "hair": {
+      "hex": "#5D379E",
+      "shade": "#4D1D72",
+      "highlight": "#7A57B6",
+      "hsv": [
+        262.1,
+        0.65,
+        0.62
+      ]
+    },
+    "accent_trim": {
+      "hex": "#F2CF0C",
+      "shade": "#A6AE00",
+      "highlight": "#FFE13D",
+      "hsv": [
+        50.8,
+        0.95,
+        0.95
+      ]
+    },
+    "skin": {
+      "hex": "#ECBEA1",
+      "shade": "#AA906C",
+      "highlight": "#FFD8BF",
+      "hsv": [
+        23.4,
+        0.315,
+        0.924
+      ]
+    },
+    "blush": {
+      "hex": "#EC667D",
+      "shade": "#AA3F3B",
+      "highlight": "#FF8C9F",
+      "hsv": [
+        350,
+        0.565,
+        0.924
+      ]
+    },
+    "gold_trim": {
+      "hex": "#F2C53D",
+      "shade": "#AEA718",
+      "highlight": "#FFD966",
+      "hsv": [
+        45,
+        0.75,
+        0.95
+      ]
+    }
+  }
+}

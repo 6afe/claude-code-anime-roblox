@@ -1,0 +1,213 @@
+{
+  "spiky": {
+    "parts_low": 12,
+    "parts_td": 29,
+    "parts_hero": 30,
+    "width_studs": 2.28,
+    "top_studs": 1.64,
+    "bottom_studs": -0.25,
+    "fringe_strands": 6,
+    "fringe_bottom_min": 0.1,
+    "fringe_stagger_std": 0.069,
+    "roles_td": [
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 25,
+    "overlap_components": 1
+  },
+  "long_straight": {
+    "parts_low": 11,
+    "parts_td": 27,
+    "parts_hero": 30,
+    "width_studs": 1.78,
+    "top_studs": 1.09,
+    "bottom_studs": -1.88,
+    "fringe_strands": 6,
+    "fringe_bottom_min": 0.15,
+    "fringe_stagger_std": 0.05,
+    "roles_td": [
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 14,
+    "overlap_components": 1
+  },
+  "twin_tails": {
+    "parts_low": 14,
+    "parts_td": 28,
+    "parts_hero": 33,
+    "width_studs": 2.63,
+    "top_studs": 0.86,
+    "bottom_studs": -1.96,
+    "fringe_strands": 6,
+    "fringe_bottom_min": 0.15,
+    "fringe_stagger_std": 0.056,
+    "roles_td": [
+      "Accent",
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 22,
+    "overlap_components": 1
+  },
+  "messy": {
+    "parts_low": 10,
+    "parts_td": 22,
+    "parts_hero": 25,
+    "width_studs": 1.91,
+    "top_studs": 1.38,
+    "bottom_studs": -0.26,
+    "fringe_strands": 6,
+    "fringe_bottom_min": 0.17,
+    "fringe_stagger_std": 0.056,
+    "roles_td": [
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 19,
+    "overlap_components": 1
+  },
+  "ponytail": {
+    "parts_low": 10,
+    "parts_td": 23,
+    "parts_hero": 25,
+    "width_studs": 1.67,
+    "top_studs": 1.25,
+    "bottom_studs": -1.83,
+    "fringe_strands": 5,
+    "fringe_bottom_min": 0.23,
+    "fringe_stagger_std": 0.021,
+    "roles_td": [
+      "Accent",
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 20,
+    "overlap_components": 1
+  },
+  "bob": {
+    "parts_low": 9,
+    "parts_td": 21,
+    "parts_hero": 24,
+    "width_studs": 1.72,
+    "top_studs": 0.85,
+    "bottom_studs": -0.57,
+    "fringe_strands": 5,
+    "fringe_bottom_min": 0.18,
+    "fringe_stagger_std": 0.01,
+    "roles_td": [
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade"
+    ],
+    "fringe_taper": 1.0,
+    "corner_pieces_td": 10,
+    "overlap_components": 1
+  },
+  "drill_curls": {
+    "parts_low": 14,
+    "parts_td": 28,
+    "parts_hero": 31,
+    "width_studs": 2.22,
+    "top_studs": 0.94,
+    "bottom_studs": -1.39,
+    "fringe_strands": 6,
+    "fringe_bottom_min": 0.16,
+    "fringe_stagger_std": 0.05,
+    "roles_td": [
+      "Accent",
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 12,
+    "overlap_components": 1
+  },
+  "side_braid": {
+    "parts_low": 12,
+    "parts_td": 22,
+    "parts_hero": 23,
+    "width_studs": 1.88,
+    "top_studs": 0.88,
+    "bottom_studs": -1.92,
+    "fringe_strands": 4,
+    "fringe_bottom_min": 0.22,
+    "fringe_stagger_std": 0.023,
+    "roles_td": [
+      "Accent",
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 13,
+    "overlap_components": 1
+  },
+  "wild_mane": {
+    "parts_low": 14,
+    "parts_td": 24,
+    "parts_hero": 24,
+    "width_studs": 2.06,
+    "top_studs": 1.46,
+    "bottom_studs": -1.25,
+    "fringe_strands": 6,
+    "fringe_bottom_min": 0.13,
+    "fringe_stagger_std": 0.057,
+    "roles_td": [
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 22,
+    "overlap_components": 1
+  },
+  "hooded": {
+    "parts_low": 8,
+    "parts_td": 21,
+    "parts_hero": 26,
+    "width_studs": 1.9,
+    "top_studs": 1.12,
+    "bottom_studs": -1.14,
+    "fringe_strands": 0,
+    "fringe_bottom_min": null,
+    "fringe_stagger_std": 0.0,
+    "roles_td": [
+      "Accent",
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade"
+    ],
+    "fringe_taper": null,
+    "corner_pieces_td": 9,
+    "overlap_components": 1
+  }
+}

@@ -1,0 +1,1 @@
+✓ anime-roblox plugin valid: manifests OK, 11 skills, 5 commands, 1 agents, frontmatter complete.

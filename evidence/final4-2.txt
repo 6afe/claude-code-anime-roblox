@@ -1,0 +1,55 @@
+== Full-match simulation (greedy auto-player, earned money only) ==
+  w 1 t=   26s base=100 money=   705 units=2 dps=    30 leaks=0
+  w 2 t=   33s base=100 money=   621 units=3 dps=    38 leaks=0
+  w 3 t=   48s base= 98 money=   996 units=4 dps=    50 leaks=2
+  w 4 t=   48s base= 98 money=  1056 units=5 dps=    63 leaks=2
+  w 5 t=   61s base= 98 money=  1441 units=6 dps=    71 leaks=2
+  w 6 t=   72s base= 98 money=  1699 units=8 dps=   104 leaks=2
+  w 7 t=   68s base= 98 money=  1044 units=11 dps=   191 leaks=2
+  w 8 t=   63s base= 98 money=  1728 units=13 dps=   234 leaks=2
+  w 9 t=   49s base= 98 money=   878 units=14 dps=   302 leaks=2
+  w10 t=   64s base= 98 money=  1991 units=15 dps=   330 leaks=2
+  w11 t=   51s base= 98 money=  1012 units=19 dps=   451 leaks=2
+  w12 t=   60s base= 98 money=  1286 units=19 dps=   499 leaks=2
+  w13 t=   61s base= 98 money=  1688 units=20 dps=   597 leaks=2
+  w14 t=   58s base= 98 money=  1364 units=24 dps=   731 leaks=2
+  w15 t=   63s base= 98 money=  2421 units=25 dps=   799 leaks=2
+  w16 t=   71s base= 98 money=  1059 units=28 dps=   968 leaks=2
+  w17 t=   72s base= 98 money=  2788 units=29 dps=  1064 leaks=2
+  w18 t=   73s base= 98 money=  1886 units=33 dps=  1277 leaks=2
+  w19 t=   64s base= 98 money=  2534 units=37 dps=  1402 leaks=2
+  w20 t=   94s base= 98 money=  4804 units=38 dps=  1473 leaks=2
+  w21 t=   65s base= 98 money=  2068 units=38 dps=  1688 leaks=2
+  w22 t=   66s base= 98 money=  2578 units=40 dps=  1837 leaks=2
+  w23 t=   68s base= 98 money=  2084 units=40 dps=  2000 leaks=2
+  w24 t=   69s base= 98 money=  3462 units=40 dps=  2186 leaks=2
+  w25 t=   72s base= 98 money=  4131 units=40 dps=  2384 leaks=2
+  w26 t=   72s base= 98 money=  3202 units=40 dps=  2679 leaks=2
+  w27 t=   72s base= 98 money=  3201 units=40 dps=  2943 leaks=2
+  w28 t=   74s base= 98 money=  5297 units=40 dps=  3184 leaks=2
+  w29 t=   71s base= 98 money=  3645 units=40 dps=  3530 leaks=2
+  w30 t=  104s base= 98 money= 10521 units=40 dps=  3625 leaks=2
+single  Normal  VICTORY base=98 leaks=2 units=40 dps=3625 moneyLeft=10521 bossTTK[w10:57s, w20:89s, w30:99s] maxWave=104s
+dual    Normal  VICTORY base=88 leaks=10 units=41 dps=4189 moneyLeft=3095 bossTTK[w10:81s, w20:66s, w30:82s] maxWave=90s
+loop    Normal  VICTORY base=100 leaks=0 units=40 dps=4014 moneyLeft=3110 bossTTK[w10:146s, w20:113s, w30:122s] maxWave=153s
+maze    Normal  VICTORY base=78 leaks=18 units=40 dps=4266 moneyLeft=3022 bossTTK[w10:117s, w20:62s, w30:114s] maxWave=159s
+crossing Normal  VICTORY base=97 leaks=3 units=41 dps=3990 moneyLeft=13583 bossTTK[w10:93s, w20:73s, w30:87s] maxWave=98s
+single  no-act  VICTORY base=92 leaks=6 vs actives base=98 activesFired=246
+single  2p      VICTORY base=100 leaks=7 units=76 defeatWave=-
+single  4p      VICTORY base=16 leaks=10 units=140 defeatWave=-
+single  Hard    VICTORY base=77 leaks=19 defeatWave=-
+single  no-eco  VICTORY base=100 dps=3600 vs eco dps=3625
+single  ground  DEFEAT  base=0 leaks=84 (flyers must punish this)
+single  no-Leg+  VICTORY base=48 leaks=4 units=33 dps=3264 (Common/Rare/Epic only)
+dual    no-Leg+  VICTORY base=90 leaks=7 units=34 dps=3706 (Common/Rare/Epic only)
+single  Nightm. DEFEAT  base=-48 leaks=37 defeatWave=30
+single  NightEvo VICTORY base=96 leaks=3 (all evolved: ceiling test)
+single  seed1   VICTORY base=98 leaks=2
+single  seed2   VICTORY base=98 leaks=2
+single  seed3   VICTORY base=98 leaks=2
+gacha adversarial always-high: first Legendary+ at pull 76, worst Epic gap 9
+gacha adversarial always-low: first Legendary+ at pull 1, worst Epic gap 0
+gacha featured guarantee: lost 50/50 -> next Legendary featured OK
+gacha spark: Mythic-flood adversarial RNG still yields featured at pull 120
+
+OK: all maps clear on Normal (incl. no-Legendary+ roster), Hard/Nightmare are late-game hard, evolved team clears Nightmare, 2p/4p clear, ablations bite, pity+spark hold under adversarial RNG.

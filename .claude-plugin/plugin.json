@@ -1,0 +1,24 @@
+{
+  "author": {
+    "name": "Mohammed Alshehri",
+    "url": "https://github.com/6afe"
+  },
+  "description": "R6 neutral joint verification, layered procedural hair linked to the TD assembler, avatar texture and Blender proof tests.",
+  "homepage": "https://github.com/6afe/claude-code-anime-roblox",
+  "keywords": [
+    "roblox",
+    "anime",
+    "tower-defense",
+    "character-design",
+    "clothing",
+    "ugc",
+    "r6",
+    "luau",
+    "blender",
+    "procedural-generation"
+  ],
+  "license": "MIT",
+  "name": "anime-roblox",
+  "repository": "https://github.com/6afe/claude-code-anime-roblox",
+  "version": "1.12.0"
+}
