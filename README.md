@@ -195,6 +195,7 @@ become your game's own identity and merchandisable IP.
 
 ```
 node scripts/validate.mjs
+node scripts/selftest.mjs     # mutation self-test: validator must FAIL on broken contracts
 python3 -m py_compile examples/*.py
 python3 examples/generate_clothing.py  # 4 outfits, 585x559 PNGs + preview sheet
 python3 examples/generate_faces.py     # 6 expressions, 512x512 + preview sheet

@@ -4,6 +4,10 @@ R6 neutral joint verification, layered procedural hair linked to the TD assemble
 
 # Changelog
 
+## Unreleased
+
+- **New:** `scripts/selftest.mjs` — mutation self-test proving `validate.mjs` actually fails on version mismatch / missing skill description (with clean-tree positive control).
+
 ## 1.11.0 — 2026-12-18
 
 PhoenixSuite R6 integration (Astra bundle 2026-12-18; local, nothing
