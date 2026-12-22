@@ -111,6 +111,7 @@ const expectedSkills = [
   "r6-hair-and-faces",
   "td-map-design",
   "phoenix-suite-r6",
+  "anime-td-unit-style",
 ];
 for (const skill of expectedSkills) {
   const rel = `skills/${skill}/SKILL.md`;
@@ -181,6 +182,9 @@ for (const rel of [
   "examples/RigCheck.luau",
   "skills/phoenix-suite-r6/SKILL.md",
   "skills/phoenix-suite-r6/R6.md",
+  "skills/anime-td-unit-style/SKILL.md",
+  "examples/td_unit_forge.py",
+  "examples/td_unit_forge.luau",
 ]) {
   if (!existsSync(join(root, rel))) problems.push(`missing ${rel}`);
 }
@@ -219,6 +223,8 @@ for (const face of ["neutral", "happy", "angry", "determined", "hurt", "surprise
 pngSize("examples/output/clothing_preview.png");
 pngSize("examples/output/faces_preview.png");
 pngSize("examples/output/hair_proof.png");
+pngSize("examples/output/td_units_proof.png");
+pngSize("examples/output/td_unit_hero.png");
 
 // Roster must contain a full rarity spread of original units.
 {
@@ -374,7 +380,7 @@ pngSize("examples/output/hair_proof.png");
   const read = (rel) => readFileSync(join(root, rel), "utf8");
   const checks = [
     ["examples/hair_recipes.luau", ["celPalette", "QUALITY_LAYER",
-      "wild_mane", "hooded", "FringeGroove", "FringeShadow",
+      "wild_mane", "hooded", "wolf_cut", "FringeGroove", "FringeShadow",
       "CornerWedgePart", "piecesOf", "seedUnit"]],
     ["examples/render_r6_proof.py", ["hair_metrics.json", "SHOWCASE",
       "TD dist"]],
@@ -407,7 +413,10 @@ pngSize("examples/output/hair_proof.png");
   const checks = [
     ["skills/phoenix-suite-r6/SKILL.md", ["R6.md", "RigCheck.luau",
       "inspect", "STOP", "NOT Studio-tested"]],
-    ["skills/phoenix-suite-r6/R6.md", ["Lock the rig", "Fringe audit",
+    ["skills/phoenix-suite-r6/R6.md",
+  "skills/anime-td-unit-style/SKILL.md",
+  "examples/td_unit_forge.py",
+  "examples/td_unit_forge.luau", ["Lock the rig", "Fringe audit",
       "RigCheck.luau"]],
     ["examples/RigCheck.luau", ["HumanoidRigType.R6", "WeldConstraint",
       "inspect", "attach", "NOT Studio-tested"]],

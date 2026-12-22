@@ -1,10 +1,10 @@
-# anime-roblox 1.12.0
+# anime-roblox 1.14.0
 
-R6 neutral joint verification, layered procedural hair linked to the TD assembler, avatar texture and Blender proof tests.
+Anime TD units in the Anime Adventures class (1.14.0): chibi R6 shell, huge layered hair, oversized weapons, layered outfits, rarity aura tiers — `examples/td_unit_forge.py` renders proof from the exact part tables emitted to `examples/td_unit_forge.luau`. See `skills/anime-td-unit-style/SKILL.md` and `examples/output/td_units_proof.png`.
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. See CHANGES.md for the tested scope.
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.14.0 contract governs when older examples conflict. See CHANGES.md for the tested scope.
 
-## Execution contract · 1.12.0
+## Execution contract · 1.14.0
 
 1. Use a clean neutral R6. Specify physical Head 2×1×1 centered at y=1.5 from torso, Torso and HumanoidRootPart 2×2×1, arms and legs 1×2×1. A 1.2 cube in older art sections means the visible stylized shell only. Use a neutral Studio rig for uploaded animation axis compatibility.
 2. Put hair_recipes beside r6-unit-assembly. Choose a new silhouette and fork rhythm from the brief. For no mesh ID use HairStyle and HairSeed. Start with 3 large masses, 6 staggered fringe blades, 2 side locks and 3 value planes. At least two visible eye corners. Make one 585×559 shirt and pants pair and align seams on the assembled character. Keep front decals separate.
@@ -85,6 +85,7 @@ live under the `anime-roblox` namespace:
 | `td-map-design` | Path layouts (single serpentine / dual merge / spiral loop / walled maze / braided crossing) with length/exposure/coverage maths + god-spot caps + spot-quality distribution/dead-lane/dual hill fairness, placement zones (Ground/Hill attributes, hills, blocked rects, chokes), themes (village/volcano/snow/sky/sakura palettes, materials, lighting, primitive prop recipes), difficulty modifiers, data-driven Luau map builder |
 | `image-to-roblox-character` | Reference image → measured design spec → R6 construction map, programmatic clothing, hair/accessory build, scored visual comparison gate (≥3 rounds, never done below gate), IP guardrail |
 | `anime-animation-style` | Exaggerated poses, anticipation/smears, TD unit timing spec (idle/attack/ability/death tables, Motor6D angles), per-unit procedural timing + melee/archer/caster/support/control archetypes + distance LOD/reduced motion, Animation Editor / Moon Animator |
+| `anime-td-unit-style` | Anime Adventures-class unit look: chibi proportions, hair-as-silhouette, oversized weapon, layered outfit, rarity aura ladder (ring→flames→shards→halo), summon-card proof gate |
 | `phoenix-suite-r6` | Astra R6 guide: lock neutral rig before styling (measured sizes, visible-head guide), TD readability, grouped Bézier hair locks + ten recipes + fringe audit, face coordinates, clothing crops, evolution gates; RigCheck.luau inspect/attach (not Studio-tested at integration) |
 | `r6-hair-and-faces` | Per-style hair construction recipes (spiky, long straight, twin-tails, messy, ponytail, bob, drill curls, side braid: part counts, stud sizes vs 1.2 Head, wedge/block/ball, silhouette rules, helmet/floating/fringe failures) + 6-expression face decal set, state swapping, roster-scale hair/face quality (unique silhouettes, one face marker per unit, perf budget) |
 

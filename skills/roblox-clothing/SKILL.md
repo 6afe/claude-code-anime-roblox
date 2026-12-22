@@ -3,7 +3,7 @@ name: roblox-clothing
 description: Design and apply Roblox classic clothing (585x559 shirt/pants templates) and t-shirt decals for original anime-inspired R6 characters and tower-defense units, including template layout, seams, transparency, hand-painted anime shading, outfit sets by archetype/rarity, and Luau application via HumanoidDescription. Use when creating shirts, pants, t-shirts, NPC/unit outfits (layered clothing is R15-only, not for R6 units), or UGC clothing for Roblox, or when debugging seams, stretching, transparency, or moderation/IP issues.
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
 
 # Roblox Clothing — Classic Templates for R6
 

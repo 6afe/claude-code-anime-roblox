@@ -3,7 +3,7 @@ name: phoenix-suite-r6
 description: Astra PhoenixSuite R6 guide (2026-12-18) — lock the neutral R6 rig before styling (measured Part sizes/rest centers, visible-head guide), TD silhouette readability, hair as grouped Bézier locks with ten recipes and fringe audit, face drawing coordinates, clothing atlas crops, evolution ladder and gates, plus RigCheck.luau rig inspection/attach. Use for every R6 character/unit build alongside r6-hair-and-faces.
 ---
 
-## Execution contract · 1.12.0
+## Execution contract · 1.13.0
 
 1. Use a clean neutral R6. Specify physical Head 2×1×1 centered at y=1.5 from torso, Torso and HumanoidRootPart 2×2×1, arms and legs 1×2×1. A 1.2 cube in older art sections means the visible stylized shell only. Use a neutral Studio rig for uploaded animation axis compatibility.
 2. Put hair_recipes beside r6-unit-assembly. Choose a new silhouette and fork rhythm from the brief. For no mesh ID use HairStyle and HairSeed. Start with 3 large masses, 6 staggered fringe blades, 2 side locks and 3 value planes. At least two visible eye corners. Make one 585×559 shirt and pants pair and align seams on the assembled character. Keep front decals separate.

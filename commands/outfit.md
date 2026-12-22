@@ -3,7 +3,7 @@ description: Design a complete Roblox clothing set — classic shirt/pants templ
 argument-hint: "<outfit description, e.g. 'crimson cyber-ninja outfit, R6, epic rarity'>"
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. 
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. 
 
 Neutral rig must be established before implementation. Finish with the evidence table and actual file paths. Run lune run examples/rig_check_test.luau. STOP on missing results.
 

@@ -209,5 +209,26 @@
     "fringe_taper": null,
     "corner_pieces_td": 9,
     "overlap_components": 1
+  },
+  "wolf_cut": {
+    "parts_low": 11,
+    "parts_td": 29,
+    "parts_hero": 30,
+    "width_studs": 1.83,
+    "top_studs": 1.28,
+    "bottom_studs": -1.23,
+    "fringe_strands": 6,
+    "fringe_bottom_min": 0.26,
+    "fringe_stagger_std": 0.026,
+    "roles_td": [
+      "Base",
+      "Deep",
+      "Highlight",
+      "Shade",
+      "Tip"
+    ],
+    "fringe_taper": 0.0,
+    "corner_pieces_td": 27,
+    "overlap_components": 1
   }
 }

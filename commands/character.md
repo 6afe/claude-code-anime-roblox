@@ -3,7 +3,7 @@ description: Design and plan the build of an original anime Roblox character fro
 argument-hint: "<character description, e.g. 'sleepy star mage girl, legendary, R6'>"
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. 
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. 
 
 Neutral rig must be established before implementation. Finish with the evidence table and actual file paths. Run lune run examples/rig_check_test.luau. STOP on missing results.
 

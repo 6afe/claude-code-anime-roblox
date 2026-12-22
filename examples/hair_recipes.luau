@@ -356,6 +356,32 @@ local RECIPES: { [string]: { PartSpec } } = {
 		p("ShineA", "Block", 0.4, 0.07, 0.06, -0.24, 0.84, -0.42, 28, 0, 12, "Highlight", false, 2),
 		p("ShineB", "Block", 0.24, 0.06, 0.06, 0.34, 0.8, -0.46, 28, 0, -16, "Highlight", false, 3),
 	},
+
+	-- WOLF CUT (rogue/bard, modern shag): heavy layered crown volume,
+	-- curtain fringe parted at centre (no centre strand — the part IS
+	-- the silhouette), jaw-length side locks, long jagged nape strands
+	-- in Tip so the back reads two-tone. Layers step down in length
+	-- crown -> sides -> nape; no flat bottom edge anywhere.
+	wolf_cut = {
+		p("Cap", "Cap", 1.4, 0.72, 1.42, 0, 0.54, 0.06, 0, 0, 0, "Base", false, 1),
+		p("CrownLayer", "Cap", 1.24, 0.5, 1.26, 0, 0.72, 0.02, -6, 0, 0, "Base", false, 2),
+		p("FringeShadow", "Block", 1.08, 0.15, 0.06, 0, 0.3, -0.62, 0, 0, 0, "Deep", false, 2),
+		p("FringeCurtainInner", "Lock", 0.34, 0.62, 0.28, 0.3, 0.5, -0.6, 8, 0, -22, "Base", true, 1),
+		p("FringeCurtainOuter", "Lock", 0.32, 0.56, 0.28, 0.58, 0.46, -0.52, 4, 0, -34, "Shade", true, 1),
+		p("FringeCurtainWisp", "Lock", 0.2, 0.44, 0.22, 0.12, 0.52, -0.62, 10, 0, -10, "Base", true, 2),
+		p("SideLock", "Lock", 0.3, 0.92, 0.44, 0.7, -0.08, -0.24, 6, 0, -8, "Base", true, 1),
+		p("SideLockInner", "Lock", 0.22, 0.74, 0.34, 0.64, -0.12, -0.42, 8, 0, -5, "Shade", true, 2),
+		p("SideTip", "Lock", 0.24, 0.4, 0.36, 0.74, -0.66, -0.18, 6, 0, -10, "Tip", true, 2),
+		p("CrownJag", "Spike", 0.36, 0.62, 0.38, 0.34, 0.88, 0.14, 14, 0, -26, "Base", true, 2),
+		p("CrownJagCenter", "Spike", 0.38, 0.58, 0.4, 0, 0.92, 0.24, 24, 0, 4, "Shade", false, 2),
+		p("BackLayer", "Lock", 0.44, 1.02, 0.3, 0.4, -0.14, 0.64, 12, 0, -8, "Shade", true, 1),
+		p("BackCenter", "Lock", 0.48, 1.12, 0.3, 0, -0.2, 0.68, 12, 0, 0, "Base", false, 1),
+		p("NapeStrand", "Lock", 0.3, 0.66, 0.26, 0.38, -0.78, 0.72, 16, 0, -12, "Tip", true, 2),
+		p("NapeCenter", "Lock", 0.34, 0.72, 0.26, 0, -0.86, 0.76, 16, 0, 3, "Tip", false, 2),
+		p("Sideburn", "Lock", 0.18, 0.48, 0.3, 0.67, -0.04, -0.38, 6, 0, -6, "Deep", true, 2),
+		p("ShineA", "Block", 0.36, 0.07, 0.06, -0.28, 0.76, -0.54, 24, 0, 20, "Highlight", false, 2),
+		p("ShineB", "Block", 0.24, 0.06, 0.06, 0.36, 0.68, -0.52, 22, 0, -18, "Highlight", false, 3),
+	},
 }
 
 local QUALITY_LAYER = { low = 1, td = 2, hero = 3 }

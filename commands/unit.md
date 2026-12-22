@@ -3,7 +3,7 @@ description: Design a full anime tower-defense unit — character concept, rarit
 argument-hint: "<unit description, e.g. 'legendary frost archer, slows enemies, evolves into blizzard queen'>"
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. 
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. 
 
 Neutral rig must be established before implementation. Finish with the evidence table and actual file paths. Run lune run examples/rig_check_test.luau. STOP on missing results.
 
@@ -43,8 +43,9 @@ skips a step is a failed answer, not an efficient one.
 8. [ ] Emit --!strict Luau config with exported type
 9. [ ] Run balancing sanity math and give verdict + first number to change
 10. [ ] Visual recipe fields (icon shape, bbox, contrast, T5/evolution parts) + pool/fairness check
-11. [ ] Active kind handled in engine + sim auto-fire policy; VFX bridge recipe; `check_r6_recipes.py` passes
-12. [ ] Finish checklist + IP note
+11. [ ] Visual built with skills/anime-td-unit-style (chibi shell, hair ≥2.1 wide, oversized weapon, aura tier = rarity) and proof rendered from the exact part table
+12. [ ] Active kind handled in engine + sim auto-fire policy; VFX bridge recipe; `check_r6_recipes.py` passes
+13. [ ] Finish checklist + IP note
 
 ### Anti-skip rules
 

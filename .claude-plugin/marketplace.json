@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Claude Code plugin for anime-style Roblox characters and tower-defense units by 6afe.",
-    "version": "1.12.0"
+    "version": "1.14.0"
   },
   "name": "claude-code-anime-roblox",
   "owner": {
@@ -15,7 +15,7 @@
         "url": "https://github.com/6afe"
       },
       "category": "game-development",
-      "description": "R6 neutral joint verification, layered procedural hair linked to the TD assembler, avatar texture and Blender proof tests.",
+      "description": "Anime TD units in the Anime Adventures class: chibi R6 shell, huge layered hair, oversized weapons, rarity auras, exact-geometry proof + Luau forge.",
       "homepage": "https://github.com/6afe/claude-code-anime-roblox",
       "keywords": [
         "roblox",
@@ -30,7 +30,7 @@
       "name": "anime-roblox",
       "repository": "https://github.com/6afe/claude-code-anime-roblox",
       "source": "./",
-      "version": "1.12.0"
+      "version": "1.14.0"
     }
   ]
 }

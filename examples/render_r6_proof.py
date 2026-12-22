@@ -57,6 +57,8 @@ SHOWCASE = {
                           torso="#3A3A44", legs="#2A2A32", face="menacing"),
     "hooded":        dict(base="#241E33", accent="#B8A9E8", skin="#D9C7B5",
                           torso="#1A1626", legs="#241E33", face="menacing"),
+    "wolf_cut":      dict(base="#3A3F4A", accent="#C8553D", skin="#E8B48C",
+                          torso="#23232E", legs="#2E2E42", face="smirk"),
 }
 
 
@@ -434,7 +436,8 @@ def main():
 
     order = list(SHOWCASE)
     scale, cell_w, cell_h, label_h = 46, 800, 330, 36
-    cols, rows = 2, 5
+    cols = 2
+    rows = (len(order) + cols - 1) // cols  # was hard-coded 5: style 11 clipped
     sheet = Image.new("RGB", (cols * cell_w + 20, rows * (cell_h + label_h) + 20),
                       (24, 24, 34))
     d = ImageDraw.Draw(sheet)

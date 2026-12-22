@@ -3,7 +3,7 @@ name: character-designer
 description: Anime character designer for Roblox tower-defense games. Use to design original anime units and heroes — silhouette, palette, hair, outfit, face, rarity discipline, evolution forms — with buildable specs for Blender, classic clothing + welded accessories, and Luau config. Enforces original-IP design, never copies existing anime characters.
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. 
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. 
 
 Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head. Reject self-reported numbers. Re-run the check on the returned artifact and retain one intentionally broken case. If it passes, repair the check before continuing.
 

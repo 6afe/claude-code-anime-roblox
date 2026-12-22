@@ -1,10 +1,33 @@
+## 1.13.0 · 2026-12-22
+
+Anime TD unit style rebuild after Mohammed's verdict on the old proof
+(normal proportions, plain outfit — not an anime TD unit). Researched
+public Anime Adventures / Anime Vanguards summon-screen descriptions;
+new `anime-td-unit-style` skill codifies the system: chibi shell
+(head 1.5, hair ≥2.1 studs wide), layered geometry outfits,
+oversized weapons with neon edge, rarity aura ladder
+(ring → flames → shards → halo), posed stance, summon-card proof.
+New `examples/td_unit_forge.py`: six original units Rare→Secret
+(109–161 native-shape parts), renders `output/td_units_proof.png` +
+`output/td_unit_hero.png` + metrics from the identical part tables
+emitted to `examples/td_unit_forge.luau` (build() welds to R6 root).
+Validator enforces the new skill/files/proofs. Honest: software
+painter proof, NOT Studio-tested; aura is static neon geometry.
+
 ## 1.12.0 · 2026-12-18
 
 R6 neutral joint verification, layered procedural hair linked to the TD assembler, avatar texture and Blender proof tests. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head. See CHANGES.md for verification and limits.
 
 # Changelog
 
-## Unreleased
+## 1.14.0 — 2026-12-22
+
+- **New hair style `wolf_cut`** (11 styles): layered shag crown,
+  centre-part curtain fringe, jaw side locks, two-tone Tip nape
+  strands. Proof render + checker pass (low=11 td=29 hero=30,
+  fringe_min=0.26, components=1). Fixed `render_r6_proof.py`
+  sheet rows hard-coded to 5, which clipped style 11 off the
+  proof sheet. Orthographic PIL proof, **not Studio-tested**.
 
 - **New:** `scripts/selftest.mjs` — mutation self-test proving `validate.mjs` actually fails on version mismatch / missing skill description (with clean-tree positive control).
 

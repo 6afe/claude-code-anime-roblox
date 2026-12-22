@@ -1,9 +1,9 @@
 ---
 name: r6-hair-and-faces
-description: Build anime hair and expression faces for classic R6 Roblox characters — layered-strand hair construction recipes (10 styles incl. enemy wild_mane/hooded) with quality tiers (low/td/hero), cel-shading roles derived from one base color, sizes in studs relative to the 1.2-stud Head, proof renders with measured gates; plus a 9-expression face decal set (neutral, happy, angry, determined, hurt, surprised, smirk, sleepy, menacing) generated with PIL and swapped by unit state in Luau. Use when making hair for an R6 unit, fixing helmet hair or floating spikes, drawing faces, or wiring expression swaps for tower-defense units. Original characters only.
+description: Build anime hair and expression faces for classic R6 Roblox characters — layered-strand hair construction recipes (11 styles incl. enemy wild_mane/hooded) with quality tiers (low/td/hero), cel-shading roles derived from one base color, sizes in studs relative to the 1.2-stud Head, proof renders with measured gates; plus a 9-expression face decal set (neutral, happy, angry, determined, hurt, surprised, smirk, sleepy, menacing) generated with PIL and swapped by unit state in Luau. Use when making hair for an R6 unit, fixing helmet hair or floating spikes, drawing faces, or wiring expression swaps for tower-defense units. Original characters only.
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
 
 # R6 Hair & Faces — Construction Recipes and Expression Sets
 
@@ -375,7 +375,7 @@ not after the Studio screenshot embarrasses it.
 User playtest verdict on v1: "hair especially bad." Root cause: 9–14
 slabs/style; a WedgePart's front face is a rectangle, so cap + 3 fringe
 wedges read as helmet + boxes. v2 (`examples/hair_recipes.luau`,
-10 styles incl. enemy `wild_mane` + `hooded`) is built from:
+11 styles incl. enemy `wild_mane` + `hooded`) is built from:
 
 - **Strands, not slabs.** Fringe = 5 separate strands, staggered
   lengths/rolls, `Deep` groove lines between them, `Deep` fringe-shadow
@@ -443,3 +443,14 @@ as Wedge, or cap as Block; measured `fringe_taper` > 0.35 (slab ≈ 1.0,
 lock ≈ 0.0; bob/hooded exempt); fringe bottom < +0.10 (covers eyes);
 overlap components ≠ 1 (floating); no proof-render look. All are
 machine-gated in `check_r6_recipes.py` — run it, then LOOK.
+
+## wolf_cut (v1.14.0)
+
+11th style: heavy layered crown (two stepped Caps), curtain
+fringe parted at centre — no centre strand, the part is the
+silhouette — jaw-length side locks, long jagged nape strands in
+Tip for a two-tone back. Fringe pieces keep the `Fringe` name
+prefix so the checker's fringe gates see them (a `Curtain*` name
+silently produced fringe_min=None and crashed the checker).
+Proof sheet rows are computed from the style count; never
+hard-code them.

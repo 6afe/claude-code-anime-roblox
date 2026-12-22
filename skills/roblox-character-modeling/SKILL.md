@@ -3,7 +3,7 @@ name: roblox-character-modeling
 description: Build stylized anime characters in Blender for Roblox tower-defense units — classic R6 rig (6 blocky parts), exact part dimensions and Motor6D joints in studs, MeshPart workflow, classic clothing textures vs accessories/welded meshes, UV and hand-painted cel textures, skinned meshes, FBX export and 3D import, poly/texture budgets for many units on screen, attachments, and unit collision flags. Use when modeling, UV unwrapping, texturing, rigging, exporting, or importing a Roblox character/unit, budgeting polygons/textures, or debugging import scale, normals, pivots, or deformation.
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
 
 # Roblox Character Modeling in Blender (Anime TD Units)
 

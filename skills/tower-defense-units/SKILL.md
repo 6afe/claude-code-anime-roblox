@@ -3,7 +3,7 @@ name: tower-defense-units
 description: Design, balance, and implement original anime-inspired tower-defense units for Roblox — unit roster design systems (rarity/role coverage, evolution forms), stat schema, DPS-per-cost balancing with a machine-checked balance script, placement/upgrade/sell systems, targeting, server-authoritative attack loops, AoE/DoT/CC abilities, enemy roster design (roles/counters/scaling/boss mechanics), gacha banners with pity and published odds, shiny variants, traits, unit cards/UI, and unit visual recipes, TD map layout/placement-zone basics (see td-map-design skill for depth), and performance with many units. Use when creating TD units, rosters, enemies or maps, balancing damage/cooldown/range/cost/upgrades, writing Luau unit configs, placement systems, wave tables or summon banners, implementing targeting/abilities/evolution, or debugging client-trusted damage and O(n^2) targeting.
 ---
 
-Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.12.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
+Read skills/phoenix-suite-r6/SKILL.md from this plugin first. Its 1.13.0 contract governs when older examples conflict. Use the live assembled unit for Studio proof. Never transfer the art shell dimensions to the physical head.
 
 # Tower Defense Units — Anime-Inspired System Design
 
